@@ -51,11 +51,8 @@ struct DefaultContentGroupProvider: ContentGroupProvider {
 
         cinematicSelectionContentGroup
         #else
-        PosterGroup(
-            library: ResumeItemsLibrary(mediaTypes: [.video]),
-            posterDisplayType: .landscape,
-            posterSize: .medium,
-            _viewContext: .isInResume
+        ResumeGroup(
+            library: ResumeItemsLibrary(mediaTypes: [.video])
         )
         #endif
 
